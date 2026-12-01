@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/sinema/WioCinema.cs3?v=b7b55645a51f",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/sinema/WioCinema.cs3?v=e591da5c3453",
     "status": 3,
     "version": 13,
     "name": "0 WioCinema",
@@ -18,22 +18,21 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/logo.png",
     "apiVersion": 1,
-    "fileSize": 2502910,
-    "fileHash": "sha256-b7b55645a51f4830968905e2ba6ddcc7c6a2cd4d59b3c58a6395aa0e42a0acc2",
-    "filesize": 2485163,
-    "hash": "b7b55645a51f4830968905e2ba6ddcc7c6a2cd4d59b3c58a6395aa0e42a0acc2"
+    "fileSize": 2502887,
+    "fileHash": "sha256-e591da5c34530de3e221b5604a8ab4e867a1535dccb2d9d8a3be36014f120df8",
+    "hash": "e591da5c34530de3e221b5604a8ab4e867a1535dccb2d9d8a3be36014f120df8"
   },
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/sinema/BingeBang.cs3",
     "status": 3,
-    "version": 2,
+    "version": 3,
     "name": "BingeBang",
     "internalName": "BingeBang",
     "authors": [
       "Wiojelt"
     ],
     "description": "BingeBang - Film ve Dizi Portali (bingebang.tv). 4K Ultra HD ve Full HD HLS akislari.",
-    "fileSize": 125514,
+    "fileSize": 131397,
     "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
     "language": "all",
     "tvTypes": [
@@ -42,7 +41,7 @@
     ],
     "iconUrl": "https://bingebang.tv/icon-512.png",
     "apiVersion": 1,
-    "fileHash": "sha256-45e611c9e195fc1887c3022b6cf151c995766036b7ab266d0c34765925bec471"
+    "fileHash": "sha256-aecd055fdfe21f77d1fe7ed67273fc78d38ace4e051c026ab508681ffd4f0a2b"
   },
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/sinema/CineCat.cs3",
